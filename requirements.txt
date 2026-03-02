@@ -1,0 +1,10 @@
+numpy>=1.24.0
+sentence-transformers>=3.0.0
+datasets[audio,vision]>=3.0.0
+torch>=2.0.0
+Pillow>=10.0.0
+fiftyone>=0.25.0
+
+# Optional: enables faster search when a wheel exists for your Python/OS.
+# On Python 3.14 this is often unavailable on Windows, so we skip it there.
+faiss-cpu; python_version < "3.14"
